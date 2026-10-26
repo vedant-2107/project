@@ -1,0 +1,180 @@
+{
+  "model": "RandomForestClassifier (200 trees, min_samples_leaf=3)",
+  "low_confidence_threshold": 0.4,
+  "min_symptoms": 2,
+  "diseases": [
+    "Bacterial Spot",
+    "Early Blight",
+    "Healthy",
+    "Late Blight",
+    "Leaf Mold",
+    "Mosaic Virus",
+    "Septoria Leaf Spot",
+    "Spider Mites",
+    "Target Spot",
+    "Yellow Leaf Curl Virus"
+  ],
+  "parts": [
+    {
+      "part": "Where it started",
+      "symptoms": [
+        {
+          "name": "lower_leaves_affected",
+          "label": "Problem started on the lower (older) leaves"
+        },
+        {
+          "name": "upper_new_leaves_affected",
+          "label": "Problem started on the upper (new) growth"
+        }
+      ]
+    },
+    {
+      "part": "Leaf",
+      "symptoms": [
+        {
+          "name": "yellowing",
+          "label": "Leaves turning yellow"
+        },
+        {
+          "name": "small_brown_spots",
+          "label": "Small brown spots on leaves"
+        },
+        {
+          "name": "large_brown_blotches",
+          "label": "Large brown patches on leaves"
+        },
+        {
+          "name": "concentric_rings",
+          "label": "Spots with ring-like (target) pattern"
+        },
+        {
+          "name": "tan_gray_centers",
+          "label": "Spots with tan or gray centers"
+        },
+        {
+          "name": "yellow_halo",
+          "label": "Yellow ring around the spots"
+        },
+        {
+          "name": "water_soaked_lesions",
+          "label": "Dark, water-soaked looking patches"
+        },
+        {
+          "name": "white_growth_under_leaf",
+          "label": "White fuzzy growth under leaves"
+        },
+        {
+          "name": "olive_brown_mold_under_leaf",
+          "label": "Olive-brown velvety mold under leaves"
+        },
+        {
+          "name": "yellow_patches_upper_surface",
+          "label": "Pale yellow patches on the top of leaves"
+        },
+        {
+          "name": "leaf_holes",
+          "label": "Small holes in leaves"
+        },
+        {
+          "name": "leaf_curling",
+          "label": "Leaves curling or cupping"
+        },
+        {
+          "name": "leaf_mottling",
+          "label": "Light and dark green mottled (mosaic) pattern"
+        },
+        {
+          "name": "leaf_distortion",
+          "label": "Narrow, twisted or fern-like leaves"
+        },
+        {
+          "name": "fine_webbing",
+          "label": "Fine webbing on leaves or stems"
+        },
+        {
+          "name": "tiny_pale_stippling",
+          "label": "Tiny pale dots (stippling) on leaves"
+        },
+        {
+          "name": "leaves_bronze_or_dry",
+          "label": "Leaves turning bronze, dry or crispy"
+        }
+      ]
+    },
+    {
+      "part": "Stem",
+      "symptoms": [
+        {
+          "name": "stem_lesions",
+          "label": "Dark spots or streaks on the stem"
+        }
+      ]
+    },
+    {
+      "part": "Fruit",
+      "symptoms": [
+        {
+          "name": "fruit_lesions",
+          "label": "Spots or sunken patches on fruit"
+        },
+        {
+          "name": "fruit_firm_brown_patches",
+          "label": "Large firm brown patches on fruit"
+        },
+        {
+          "name": "fruit_scabby_spots",
+          "label": "Raised, rough scabby spots on fruit"
+        }
+      ]
+    },
+    {
+      "part": "Whole plant",
+      "symptoms": [
+        {
+          "name": "leaf_wilting",
+          "label": "Leaves wilting or drooping"
+        },
+        {
+          "name": "leaf_drop",
+          "label": "Leaves falling off"
+        },
+        {
+          "name": "stunted_growth",
+          "label": "Plant growing slowly or stunted"
+        },
+        {
+          "name": "reduced_fruit_set",
+          "label": "Few fruits or flowers dropping"
+        }
+      ]
+    },
+    {
+      "part": "Conditions",
+      "symptoms": [
+        {
+          "name": "humid_wet_weather",
+          "label": "Recent humid, rainy or wet weather"
+        },
+        {
+          "name": "hot_dry_weather",
+          "label": "Recent hot and dry weather"
+        },
+        {
+          "name": "poor_air_circulation",
+          "label": "Crowded plants, poor air flow or greenhouse"
+        },
+        {
+          "name": "whiteflies_present",
+          "label": "Whiteflies seen on the plants"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "validation_top1": 0.873,
+    "validation_top3": 0.983,
+    "test_top1": 0.848,
+    "test_top3": 0.982
+  },
+  "data_note": "Trained on a synthetic dataset generated from an estimated symptom-frequency table. Accuracy reflects the generated data, not performance on real farms."
+}
